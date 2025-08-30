@@ -1,0 +1,71 @@
+====================== Let's go!! ======================
+
+=============================
+[이전까지의 clock:0]
+[fetch    | pc = 0x0] instruction = 0x27bdfff8 sp = 0x1000000
+
+=============================
+[decode   | pc = 0x0] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xfffffff8, fun =0x38
+[이전까지의 clock:2]
+[fetch    | pc = 0x4] instruction = 0xafbe0004 sp = 0x1000000
+
+=============================
+[execute  | pc = 0x0] addi/addiu : alu_result:16777208(0xfffff8)
+[decode   | pc = 0x4] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:5]
+[fetch    | pc = 0x8] instruction = 0x3a0f021 sp = 0x1000000
+
+=============================
+[writeback| pc = 0x0] regs[29] = 0xfffff8
+[execute  | pc = 0x4] sw : regs[30]값인 0(0x0)를 저장 예정
+[decode   | pc = 0x8] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:9]
+[fetch    | pc = 0xc] instruction = 0x0 sp = 0xfffff8
+
+=============================
+cache miss...
+[Store    | pc = 0x4] Memory[0x3fffff] = 0(0x0)
+[execute  | pc = 0x8] addu : alu_result : 16777208(0xfffff8)
+[decode   | pc = 0xc] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:13]
+[fetch    | pc = 0x10] instruction = 0x3c0e821 sp = 0xfffff8
+
+=============================
+[writeback| pc = 0x8] regs[30] = 0xfffff8
+[execute  | pc = 0xc] sll(nop)
+[decode   | pc = 0x10] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:17]
+[fetch    | pc = 0x14] instruction = 0x8fbe0004 sp = 0xfffff8
+
+=============================
+[execute  | pc = 0x10] addu : alu_result : 16777208(0xfffff8)
+[decode   | pc = 0x14] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:20]
+[fetch    | pc = 0x18] instruction = 0x27bd0008 sp = 0xfffff8
+
+=============================
+[writeback| pc = 0x10] regs[29] = 0xfffff8
+[execute  | pc = 0x14] lw : Memory[0xfffffc]에서 값 불러올 예정
+[decode   | pc = 0x18] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:24]
+[fetch    | pc = 0x1c] instruction = 0x3e00008 sp = 0xfffff8
+
+=============================
+cache hit!!!
+[Load     | pc = 0x14] cacheSet[1].cacheline[1].data[63] = 0
+[writeback| pc = 0x14] regs[30] = 0x0
+[execute  | pc = 0x18] addi/addiu : alu_result:16777216(0x1000000)
+[decode   | pc = 0x1c] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:29]
+[fetch    | pc = 0x20] instruction = 0x0 sp = 0xfffff8
+
+=============================
+[writeback| pc = 0x18] regs[29] = 0x1000000
+[execute  | pc = 0x1c] jr :0xffffffff로 이동
+[decode   | pc = 0x20] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+
+=============================
+global_timer: 1001
+total cycles: 33
+number of branches: 0
+pc = 0x18 결과 = 0 (10진수), 0x0 (16진수)

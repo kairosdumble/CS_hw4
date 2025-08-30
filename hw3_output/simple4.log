@@ -1,0 +1,1918 @@
+====================== Let's go!! ======================
+
+=============================
+[이전까지의 clock:0]
+[fetch    | pc = 0x0] instruction = 0x27bdffe0 sp = 0x1000000
+
+=============================
+[decode   | pc = 0x0] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffe0, fun =0x20
+[이전까지의 clock:2]
+[fetch    | pc = 0x4] instruction = 0xafbf001c sp = 0x1000000
+
+=============================
+[execute  | pc = 0x0] addi/addiu : alu_result:16777184(0xffffe0)
+[decode   | pc = 0x4] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x1c, fun =0x1c
+[이전까지의 clock:5]
+[fetch    | pc = 0x8] instruction = 0xafbe0018 sp = 0x1000000
+
+=============================
+[writeback| pc = 0x0] regs[29] = 0xffffe0
+[execute  | pc = 0x4] sw : regs[31]값인 -1(0xffffffff)를 저장 예정
+[decode   | pc = 0x8] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:9]
+[fetch    | pc = 0xc] instruction = 0x3a0f021 sp = 0xffffe0
+
+=============================
+[Store    | pc = 0x4] Memory[0x3fffff] = -1(0xffffffff)
+[execute  | pc = 0x8] sw : regs[30]값인 0(0x0)를 저장 예정
+[decode   | pc = 0xc] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:13]
+[fetch    | pc = 0x10] instruction = 0x2404000a sp = 0xffffe0
+
+=============================
+[Store    | pc = 0x8] Memory[0x3ffffe] = 0(0x0)
+[execute  | pc = 0xc] addu : alu_result : 16777184(0xffffe0)
+[decode   | pc = 0x10] opcode: 0x9 rs: 0 rt: 4 rd: 0 s_imm: 0xa, fun =0xa
+[이전까지의 clock:17]
+[fetch    | pc = 0x14] instruction = 0xc00000d sp = 0xffffe0
+
+=============================
+[writeback| pc = 0xc] regs[30] = 0xffffe0
+[execute  | pc = 0x10] addi/addiu : alu_result:10(0xa)
+[decode   | pc = 0x14] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:21]
+[fetch    | pc = 0x18] instruction = 0x0 sp = 0xffffe0
+
+=============================
+[writeback| pc = 0x10] regs[4] = 0xa
+[execute  | pc = 0x14] jal: 0x1c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x18] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:25]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xffffe0
+
+=============================
+[execute  | pc = 0x18] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:28]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xffffe0
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16777144(0xffffb8)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:31]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xffffe0
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xffffb8
+[execute  | pc = 0x38] sw : regs[31]값인 28(0x1c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:35]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xffffb8
+
+=============================
+[Store    | pc = 0x38] Memory[0x3ffff7] = 28(0x1c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16777184(0xffffe0)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:39]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xffffb8
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3ffff6] = 16777184(0xffffe0)
+[execute  | pc = 0x40] addu : alu_result : 16777144(0xffffb8)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:43]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xffffb8
+[execute  | pc = 0x44] sw : regs[4]값인 10(0xa)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:47]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xffffb8
+
+=============================
+[Store    | pc = 0x44] Memory[0x3ffff8] = 10(0xa)
+[execute  | pc = 0x48] lw : Memory[0xffffe0]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:51]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xffffb8
+
+=============================
+[Load     | pc = 0x48] regs[3] = 10
+[writeback| pc = 0x48] regs[3] = 0xa
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:56]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 10, v2 = 1, alu_result = 9
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:60]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x9
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:64]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xffffb8
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xffffe0]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:67]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xffffb8
+
+=============================
+[Load     | pc = 0x64] regs[2] = 10
+[writeback| pc = 0x64] regs[2] = 0xa
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:72]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xffffb8
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:9(0x9)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:75]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x9
+[execute  | pc = 0x70] addu : alu_result : 9(0x9)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:79]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x9
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:83]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xffffb8
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:86]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xffffb8
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16777104(0xffff90)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:89]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xffff90
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:93]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xffff90
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffed] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16777144(0xffffb8)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:97]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xffff90
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffec] = 16777144(0xffffb8)
+[execute  | pc = 0x40] addu : alu_result : 16777104(0xffff90)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:101]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xffff90
+[execute  | pc = 0x44] sw : regs[4]값인 9(0x9)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:105]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xffff90
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffee] = 9(0x9)
+[execute  | pc = 0x48] lw : Memory[0xffffb8]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:109]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xffff90
+
+=============================
+[Load     | pc = 0x48] regs[3] = 9
+[writeback| pc = 0x48] regs[3] = 0x9
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:114]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 9, v2 = 1, alu_result = 8
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:118]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x8
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:122]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xffff90
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xffffb8]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:125]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xffff90
+
+=============================
+[Load     | pc = 0x64] regs[2] = 9
+[writeback| pc = 0x64] regs[2] = 0x9
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:130]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xffff90
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:8(0x8)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:133]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xffff90
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x8
+[execute  | pc = 0x70] addu : alu_result : 8(0x8)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:137]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x8
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:141]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xffff90
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:144]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xffff90
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16777064(0xffff68)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:147]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xffff68
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:151]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xffff68
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffe3] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16777104(0xffff90)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:155]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xffff68
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffe2] = 16777104(0xffff90)
+[execute  | pc = 0x40] addu : alu_result : 16777064(0xffff68)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:159]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xffff68
+[execute  | pc = 0x44] sw : regs[4]값인 8(0x8)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:163]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xffff68
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffe4] = 8(0x8)
+[execute  | pc = 0x48] lw : Memory[0xffff90]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:167]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xffff68
+
+=============================
+[Load     | pc = 0x48] regs[3] = 8
+[writeback| pc = 0x48] regs[3] = 0x8
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:172]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 8, v2 = 1, alu_result = 7
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:176]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x7
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:180]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xffff68
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xffff90]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:183]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xffff68
+
+=============================
+[Load     | pc = 0x64] regs[2] = 8
+[writeback| pc = 0x64] regs[2] = 0x8
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:188]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xffff68
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:7(0x7)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:191]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xffff68
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x7
+[execute  | pc = 0x70] addu : alu_result : 7(0x7)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:195]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x7
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:199]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xffff68
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:202]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xffff68
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16777024(0xffff40)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:205]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xffff40
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:209]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xffff40
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffd9] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16777064(0xffff68)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:213]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xffff40
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffd8] = 16777064(0xffff68)
+[execute  | pc = 0x40] addu : alu_result : 16777024(0xffff40)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:217]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xffff40
+[execute  | pc = 0x44] sw : regs[4]값인 7(0x7)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:221]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xffff40
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffda] = 7(0x7)
+[execute  | pc = 0x48] lw : Memory[0xffff68]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:225]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xffff40
+
+=============================
+[Load     | pc = 0x48] regs[3] = 7
+[writeback| pc = 0x48] regs[3] = 0x7
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:230]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 7, v2 = 1, alu_result = 6
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:234]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x6
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:238]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xffff40
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xffff68]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:241]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xffff40
+
+=============================
+[Load     | pc = 0x64] regs[2] = 7
+[writeback| pc = 0x64] regs[2] = 0x7
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:246]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xffff40
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:6(0x6)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:249]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xffff40
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x6
+[execute  | pc = 0x70] addu : alu_result : 6(0x6)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:253]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x6
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:257]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xffff40
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:260]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xffff40
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16776984(0xffff18)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:263]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xffff18
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:267]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xffff18
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffcf] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16777024(0xffff40)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:271]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xffff18
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffce] = 16777024(0xffff40)
+[execute  | pc = 0x40] addu : alu_result : 16776984(0xffff18)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:275]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xffff18
+[execute  | pc = 0x44] sw : regs[4]값인 6(0x6)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:279]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xffff18
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffd0] = 6(0x6)
+[execute  | pc = 0x48] lw : Memory[0xffff40]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:283]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xffff18
+
+=============================
+[Load     | pc = 0x48] regs[3] = 6
+[writeback| pc = 0x48] regs[3] = 0x6
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:288]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 6, v2 = 1, alu_result = 5
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:292]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x5
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:296]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xffff18
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xffff40]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:299]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xffff18
+
+=============================
+[Load     | pc = 0x64] regs[2] = 6
+[writeback| pc = 0x64] regs[2] = 0x6
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:304]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xffff18
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:5(0x5)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:307]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xffff18
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x5
+[execute  | pc = 0x70] addu : alu_result : 5(0x5)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:311]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x5
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:315]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xffff18
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:318]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xffff18
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16776944(0xfffef0)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:321]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xfffef0
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:325]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xfffef0
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffc5] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16776984(0xffff18)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:329]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xfffef0
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffc4] = 16776984(0xffff18)
+[execute  | pc = 0x40] addu : alu_result : 16776944(0xfffef0)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:333]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xfffef0
+[execute  | pc = 0x44] sw : regs[4]값인 5(0x5)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:337]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xfffef0
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffc6] = 5(0x5)
+[execute  | pc = 0x48] lw : Memory[0xffff18]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:341]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xfffef0
+
+=============================
+[Load     | pc = 0x48] regs[3] = 5
+[writeback| pc = 0x48] regs[3] = 0x5
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:346]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 5, v2 = 1, alu_result = 4
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:350]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x4
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:354]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xfffef0
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xffff18]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:357]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xfffef0
+
+=============================
+[Load     | pc = 0x64] regs[2] = 5
+[writeback| pc = 0x64] regs[2] = 0x5
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:362]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xfffef0
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:4(0x4)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:365]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x4
+[execute  | pc = 0x70] addu : alu_result : 4(0x4)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:369]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x4
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:373]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xfffef0
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:376]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xfffef0
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16776904(0xfffec8)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:379]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xfffec8
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:383]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xfffec8
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffbb] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16776944(0xfffef0)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:387]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xfffec8
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffba] = 16776944(0xfffef0)
+[execute  | pc = 0x40] addu : alu_result : 16776904(0xfffec8)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:391]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xfffec8
+[execute  | pc = 0x44] sw : regs[4]값인 4(0x4)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:395]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xfffec8
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffbc] = 4(0x4)
+[execute  | pc = 0x48] lw : Memory[0xfffef0]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:399]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xfffec8
+
+=============================
+[Load     | pc = 0x48] regs[3] = 4
+[writeback| pc = 0x48] regs[3] = 0x4
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:404]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 4, v2 = 1, alu_result = 3
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:408]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x3
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:412]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xfffec8
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xfffef0]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:415]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xfffec8
+
+=============================
+[Load     | pc = 0x64] regs[2] = 4
+[writeback| pc = 0x64] regs[2] = 0x4
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:420]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xfffec8
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:3(0x3)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:423]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x3
+[execute  | pc = 0x70] addu : alu_result : 3(0x3)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:427]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x3
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:431]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xfffec8
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:434]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xfffec8
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16776864(0xfffea0)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:437]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xfffea0
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:441]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xfffea0
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffb1] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16776904(0xfffec8)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:445]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xfffea0
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffb0] = 16776904(0xfffec8)
+[execute  | pc = 0x40] addu : alu_result : 16776864(0xfffea0)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:449]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xfffea0
+[execute  | pc = 0x44] sw : regs[4]값인 3(0x3)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:453]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xfffea0
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffb2] = 3(0x3)
+[execute  | pc = 0x48] lw : Memory[0xfffec8]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:457]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xfffea0
+
+=============================
+[Load     | pc = 0x48] regs[3] = 3
+[writeback| pc = 0x48] regs[3] = 0x3
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:462]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 3, v2 = 1, alu_result = 2
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:466]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x2
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:470]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xfffea0
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xfffec8]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:473]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xfffea0
+
+=============================
+[Load     | pc = 0x64] regs[2] = 3
+[writeback| pc = 0x64] regs[2] = 0x3
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:478]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xfffea0
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:2(0x2)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:481]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x2
+[execute  | pc = 0x70] addu : alu_result : 2(0x2)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:485]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x2
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:489]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xfffea0
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:492]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xfffea0
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16776824(0xfffe78)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:495]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xfffe78
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:499]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xfffe78
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fffa7] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16776864(0xfffea0)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:503]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xfffe78
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fffa6] = 16776864(0xfffea0)
+[execute  | pc = 0x40] addu : alu_result : 16776824(0xfffe78)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:507]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xfffe78
+[execute  | pc = 0x44] sw : regs[4]값인 2(0x2)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:511]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xfffe78
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fffa8] = 2(0x2)
+[execute  | pc = 0x48] lw : Memory[0xfffea0]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:515]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xfffe78
+
+=============================
+[Load     | pc = 0x48] regs[3] = 2
+[writeback| pc = 0x48] regs[3] = 0x2
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:520]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 2, v2 = 1, alu_result = 1
+                       0x64로 이동
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:524]
+[fetch    | pc = 0x64] instruction = 0x8fc20028 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x1
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x64] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:528]
+[fetch    | pc = 0x68] instruction = 0x0 sp = 0xfffe78
+
+=============================
+[execute  | pc = 0x64] lw : Memory[0xfffea0]에서 값 불러올 예정
+[decode   | pc = 0x68] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:531]
+[fetch    | pc = 0x6c] instruction = 0x2442ffff sp = 0xfffe78
+
+=============================
+[Load     | pc = 0x64] regs[2] = 2
+[writeback| pc = 0x64] regs[2] = 0x2
+[execute  | pc = 0x68] sll(nop)
+[decode   | pc = 0x6c] opcode: 0x9 rs: 2 rt: 2 rd: 31 s_imm: 0xffffffff, fun =0x3f
+[이전까지의 clock:536]
+[fetch    | pc = 0x70] instruction = 0x402021 sp = 0xfffe78
+
+=============================
+[execute  | pc = 0x6c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x70] opcode: 0x0 rs: 2 rt: 0 rd: 4 s_imm: 0x2021, fun =0x21
+[이전까지의 clock:539]
+[fetch    | pc = 0x74] instruction = 0xc00000d sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x6c] regs[2] = 0x1
+[execute  | pc = 0x70] addu : alu_result : 1(0x1)
+[decode   | pc = 0x74] opcode: 0x3 rs: 0 rt: 0 rd: 0 s_imm: 0xd, fun =0xd
+[이전까지의 clock:543]
+[fetch    | pc = 0x78] instruction = 0x0 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x70] regs[4] = 0x1
+[execute  | pc = 0x74] jal: 0x7c로 리턴주소 저장 후 0x34로이동
+[decode   | pc = 0x78] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:547]
+[fetch    | pc = 0x34] instruction = 0x27bdffd8 sp = 0xfffe78
+
+=============================
+[execute  | pc = 0x78] sll(nop)
+[decode   | pc = 0x34] opcode: 0x9 rs: 29 rt: 29 rd: 31 s_imm: 0xffffffd8, fun =0x18
+[이전까지의 clock:550]
+[fetch    | pc = 0x38] instruction = 0xafbf0024 sp = 0xfffe78
+
+=============================
+[execute  | pc = 0x34] addi/addiu : alu_result:16776784(0xfffe50)
+[decode   | pc = 0x38] opcode: 0x2b rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:553]
+[fetch    | pc = 0x3c] instruction = 0xafbe0020 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x34] regs[29] = 0xfffe50
+[execute  | pc = 0x38] sw : regs[31]값인 124(0x7c)를 저장 예정
+[decode   | pc = 0x3c] opcode: 0x2b rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:557]
+[fetch    | pc = 0x40] instruction = 0x3a0f021 sp = 0xfffe50
+
+=============================
+[Store    | pc = 0x38] Memory[0x3fff9d] = 124(0x7c)
+[execute  | pc = 0x3c] sw : regs[30]값인 16776824(0xfffe78)를 저장 예정
+[decode   | pc = 0x40] opcode: 0x0 rs: 29 rt: 0 rd: 30 s_imm: 0xfffff021, fun =0x21
+[이전까지의 clock:561]
+[fetch    | pc = 0x44] instruction = 0xafc40028 sp = 0xfffe50
+
+=============================
+[Store    | pc = 0x3c] Memory[0x3fff9c] = 16776824(0xfffe78)
+[execute  | pc = 0x40] addu : alu_result : 16776784(0xfffe50)
+[decode   | pc = 0x44] opcode: 0x2b rs: 30 rt: 4 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:565]
+[fetch    | pc = 0x48] instruction = 0x8fc30028 sp = 0xfffe50
+
+=============================
+[writeback| pc = 0x40] regs[30] = 0xfffe50
+[execute  | pc = 0x44] sw : regs[4]값인 1(0x1)를 저장 예정
+[decode   | pc = 0x48] opcode: 0x23 rs: 30 rt: 3 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:569]
+[fetch    | pc = 0x4c] instruction = 0x24020001 sp = 0xfffe50
+
+=============================
+[Store    | pc = 0x44] Memory[0x3fff9e] = 1(0x1)
+[execute  | pc = 0x48] lw : Memory[0xfffe78]에서 값 불러올 예정
+[decode   | pc = 0x4c] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:573]
+[fetch    | pc = 0x50] instruction = 0x14620004 sp = 0xfffe50
+
+=============================
+[Load     | pc = 0x48] regs[3] = 1
+[writeback| pc = 0x48] regs[3] = 0x1
+[execute  | pc = 0x4c] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x50] opcode: 0x5 rs: 3 rt: 2 rd: 0 s_imm: 0x4, fun =0x4
+[이전까지의 clock:578]
+[fetch    | pc = 0x54] instruction = 0x0 sp = 0xfffe50
+
+=============================
+[writeback| pc = 0x4c] regs[2] = 0x1
+[execute  | pc = 0x50] br: v1 = 1, v2 = 1, alu_result = 0
+[decode   | pc = 0x54] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:582]
+[fetch    | pc = 0x58] instruction = 0x24020001 sp = 0xfffe50
+
+=============================
+[writeback| pc = 0x50] regs[2] = 0x0
+[execute  | pc = 0x54] sll(nop)
+[decode   | pc = 0x58] opcode: 0x9 rs: 0 rt: 2 rd: 0 s_imm: 0x1, fun =0x1
+[이전까지의 clock:586]
+[fetch    | pc = 0x5c] instruction = 0x8000025 sp = 0xfffe50
+
+=============================
+[execute  | pc = 0x58] addi/addiu : alu_result:1(0x1)
+[decode   | pc = 0x5c] opcode: 0x2 rs: 0 rt: 0 rd: 0 s_imm: 0x25, fun =0x25
+[이전까지의 clock:589]
+[fetch    | pc = 0x60] instruction = 0x0 sp = 0xfffe50
+
+=============================
+[writeback| pc = 0x58] regs[2] = 0x1
+[execute  | pc = 0x5c] J 계속 pc읽어감
+[decode   | pc = 0x60] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:593]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xfffe50
+
+=============================
+[execute  | pc = 0x60] sll(nop)
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:596]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xfffe50
+
+=============================
+[execute  | pc = 0x94] addu : alu_result : 16776784(0xfffe50)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:599]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xfffe50
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xfffe50
+[execute  | pc = 0x98] lw : Memory[0xfffe74]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:603]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xfffe50
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xfffe70]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:608]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xfffe50
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16776824
+[writeback| pc = 0x9c] regs[30] = 0xfffe78
+[execute  | pc = 0xa0] addi/addiu : alu_result:16776824(0xfffe78)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:613]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xfffe50
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xfffe78
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:617]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xfffe78
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:620]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xfffe78
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 1(0x1)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:623]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0x1
+[execute  | pc = 0x80] lw : Memory[0xfffea0]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:627]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xfffe78
+
+=============================
+[Load     | pc = 0x80] regs[2] = 2
+[writeback| pc = 0x80] regs[2] = 0x2
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:632]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xfffe78
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 3(0x3)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:635]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0x3
+[execute  | pc = 0x8c] sw : regs[2]값인 3(0x3)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:639]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xfffe78
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffa4] = 3(0x3)
+[execute  | pc = 0x90] lw : Memory[0xfffe90]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:643]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xfffe78
+
+=============================
+[Load     | pc = 0x90] regs[2] = 3
+[writeback| pc = 0x90] regs[2] = 0x3
+[execute  | pc = 0x94] addu : alu_result : 16776824(0xfffe78)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:648]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xfffe78
+[execute  | pc = 0x98] lw : Memory[0xfffe9c]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:652]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xfffe78
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xfffe98]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:657]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xfffe78
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16776864
+[writeback| pc = 0x9c] regs[30] = 0xfffea0
+[execute  | pc = 0xa0] addi/addiu : alu_result:16776864(0xfffea0)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:662]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xfffe78
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xfffea0
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:666]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xfffea0
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:669]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xfffea0
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 3(0x3)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:672]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0x3
+[execute  | pc = 0x80] lw : Memory[0xfffec8]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:676]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xfffea0
+
+=============================
+[Load     | pc = 0x80] regs[2] = 3
+[writeback| pc = 0x80] regs[2] = 0x3
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:681]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xfffea0
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 6(0x6)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:684]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0x6
+[execute  | pc = 0x8c] sw : regs[2]값인 6(0x6)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:688]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xfffea0
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffae] = 6(0x6)
+[execute  | pc = 0x90] lw : Memory[0xfffeb8]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:692]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xfffea0
+
+=============================
+[Load     | pc = 0x90] regs[2] = 6
+[writeback| pc = 0x90] regs[2] = 0x6
+[execute  | pc = 0x94] addu : alu_result : 16776864(0xfffea0)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:697]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xfffea0
+[execute  | pc = 0x98] lw : Memory[0xfffec4]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:701]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xfffea0
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xfffec0]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:706]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xfffea0
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16776904
+[writeback| pc = 0x9c] regs[30] = 0xfffec8
+[execute  | pc = 0xa0] addi/addiu : alu_result:16776904(0xfffec8)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:711]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xfffea0
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xfffec8
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:715]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xfffec8
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:718]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xfffec8
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 6(0x6)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:721]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0x6
+[execute  | pc = 0x80] lw : Memory[0xfffef0]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:725]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xfffec8
+
+=============================
+[Load     | pc = 0x80] regs[2] = 4
+[writeback| pc = 0x80] regs[2] = 0x4
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:730]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xfffec8
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 10(0xa)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:733]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0xa
+[execute  | pc = 0x8c] sw : regs[2]값인 10(0xa)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:737]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xfffec8
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffb8] = 10(0xa)
+[execute  | pc = 0x90] lw : Memory[0xfffee0]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:741]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xfffec8
+
+=============================
+[Load     | pc = 0x90] regs[2] = 10
+[writeback| pc = 0x90] regs[2] = 0xa
+[execute  | pc = 0x94] addu : alu_result : 16776904(0xfffec8)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:746]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xfffec8
+[execute  | pc = 0x98] lw : Memory[0xfffeec]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:750]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xfffec8
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xfffee8]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:755]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xfffec8
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16776944
+[writeback| pc = 0x9c] regs[30] = 0xfffef0
+[execute  | pc = 0xa0] addi/addiu : alu_result:16776944(0xfffef0)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:760]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xfffec8
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xfffef0
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:764]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xfffef0
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:767]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xfffef0
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 10(0xa)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:770]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0xa
+[execute  | pc = 0x80] lw : Memory[0xffff18]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:774]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xfffef0
+
+=============================
+[Load     | pc = 0x80] regs[2] = 5
+[writeback| pc = 0x80] regs[2] = 0x5
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:779]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xfffef0
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 15(0xf)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:782]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0xf
+[execute  | pc = 0x8c] sw : regs[2]값인 15(0xf)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:786]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xfffef0
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffc2] = 15(0xf)
+[execute  | pc = 0x90] lw : Memory[0xffff08]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:790]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xfffef0
+
+=============================
+[Load     | pc = 0x90] regs[2] = 15
+[writeback| pc = 0x90] regs[2] = 0xf
+[execute  | pc = 0x94] addu : alu_result : 16776944(0xfffef0)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:795]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xfffef0
+[execute  | pc = 0x98] lw : Memory[0xffff14]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:799]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xfffef0
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xffff10]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:804]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xfffef0
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16776984
+[writeback| pc = 0x9c] regs[30] = 0xffff18
+[execute  | pc = 0xa0] addi/addiu : alu_result:16776984(0xffff18)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:809]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xfffef0
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xffff18
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:813]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xffff18
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:816]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xffff18
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 15(0xf)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:819]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0xf
+[execute  | pc = 0x80] lw : Memory[0xffff40]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:823]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xffff18
+
+=============================
+[Load     | pc = 0x80] regs[2] = 6
+[writeback| pc = 0x80] regs[2] = 0x6
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:828]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xffff18
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 21(0x15)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:831]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0x15
+[execute  | pc = 0x8c] sw : regs[2]값인 21(0x15)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:835]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xffff18
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffcc] = 21(0x15)
+[execute  | pc = 0x90] lw : Memory[0xffff30]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:839]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xffff18
+
+=============================
+[Load     | pc = 0x90] regs[2] = 21
+[writeback| pc = 0x90] regs[2] = 0x15
+[execute  | pc = 0x94] addu : alu_result : 16776984(0xffff18)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:844]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xffff18
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xffff18
+[execute  | pc = 0x98] lw : Memory[0xffff3c]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:848]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xffff18
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xffff38]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:853]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xffff18
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16777024
+[writeback| pc = 0x9c] regs[30] = 0xffff40
+[execute  | pc = 0xa0] addi/addiu : alu_result:16777024(0xffff40)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:858]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xffff18
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xffff40
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:862]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xffff40
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:865]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xffff40
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 21(0x15)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:868]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0x15
+[execute  | pc = 0x80] lw : Memory[0xffff68]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:872]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xffff40
+
+=============================
+[Load     | pc = 0x80] regs[2] = 7
+[writeback| pc = 0x80] regs[2] = 0x7
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:877]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xffff40
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 28(0x1c)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:880]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0x1c
+[execute  | pc = 0x8c] sw : regs[2]값인 28(0x1c)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:884]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xffff40
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffd6] = 28(0x1c)
+[execute  | pc = 0x90] lw : Memory[0xffff58]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:888]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xffff40
+
+=============================
+[Load     | pc = 0x90] regs[2] = 28
+[writeback| pc = 0x90] regs[2] = 0x1c
+[execute  | pc = 0x94] addu : alu_result : 16777024(0xffff40)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:893]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xffff40
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xffff40
+[execute  | pc = 0x98] lw : Memory[0xffff64]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:897]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xffff40
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xffff60]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:902]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xffff40
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16777064
+[writeback| pc = 0x9c] regs[30] = 0xffff68
+[execute  | pc = 0xa0] addi/addiu : alu_result:16777064(0xffff68)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:907]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xffff40
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xffff68
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:911]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xffff68
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:914]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xffff68
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 28(0x1c)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:917]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0x1c
+[execute  | pc = 0x80] lw : Memory[0xffff90]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:921]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xffff68
+
+=============================
+[Load     | pc = 0x80] regs[2] = 8
+[writeback| pc = 0x80] regs[2] = 0x8
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:926]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xffff68
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 36(0x24)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:929]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0x24
+[execute  | pc = 0x8c] sw : regs[2]값인 36(0x24)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:933]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xffff68
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffe0] = 36(0x24)
+[execute  | pc = 0x90] lw : Memory[0xffff80]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:937]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xffff68
+
+=============================
+[Load     | pc = 0x90] regs[2] = 36
+[writeback| pc = 0x90] regs[2] = 0x24
+[execute  | pc = 0x94] addu : alu_result : 16777064(0xffff68)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:942]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xffff68
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xffff68
+[execute  | pc = 0x98] lw : Memory[0xffff8c]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:946]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xffff68
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xffff88]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:951]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xffff68
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16777104
+[writeback| pc = 0x9c] regs[30] = 0xffff90
+[execute  | pc = 0xa0] addi/addiu : alu_result:16777104(0xffff90)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:956]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xffff68
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xffff90
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:960]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xffff90
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:963]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xffff90
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 36(0x24)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:966]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0x24
+[execute  | pc = 0x80] lw : Memory[0xffffb8]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:970]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xffff90
+
+=============================
+[Load     | pc = 0x80] regs[2] = 9
+[writeback| pc = 0x80] regs[2] = 0x9
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:975]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xffff90
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 45(0x2d)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:978]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0x2d
+[execute  | pc = 0x8c] sw : regs[2]값인 45(0x2d)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:982]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xffff90
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3fffea] = 45(0x2d)
+[execute  | pc = 0x90] lw : Memory[0xffffa8]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:986]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xffff90
+
+=============================
+[Load     | pc = 0x90] regs[2] = 45
+[writeback| pc = 0x90] regs[2] = 0x2d
+[execute  | pc = 0x94] addu : alu_result : 16777104(0xffff90)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:991]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xffff90
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xffff90
+[execute  | pc = 0x98] lw : Memory[0xffffb4]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:995]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xffff90
+
+=============================
+[Load     | pc = 0x98] regs[31] = 124
+[writeback| pc = 0x98] regs[31] = 0x7c
+[execute  | pc = 0x9c] lw : Memory[0xffffb0]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:1000]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xffff90
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16777144
+[writeback| pc = 0x9c] regs[30] = 0xffffb8
+[execute  | pc = 0xa0] addi/addiu : alu_result:16777144(0xffffb8)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:1005]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xffff90
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xffffb8
+[execute  | pc = 0xa4] jr :0x7c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:1009]
+[fetch    | pc = 0x7c] instruction = 0x401821 sp = 0xffffb8
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x7c] opcode: 0x0 rs: 2 rt: 0 rd: 3 s_imm: 0x1821, fun =0x21
+[이전까지의 clock:1012]
+[fetch    | pc = 0x80] instruction = 0x8fc20028 sp = 0xffffb8
+
+=============================
+[execute  | pc = 0x7c] addu : alu_result : 45(0x2d)
+[decode   | pc = 0x80] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:1015]
+[fetch    | pc = 0x84] instruction = 0x0 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x7c] regs[3] = 0x2d
+[execute  | pc = 0x80] lw : Memory[0xffffe0]에서 값 불러올 예정
+[decode   | pc = 0x84] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:1019]
+[fetch    | pc = 0x88] instruction = 0x621021 sp = 0xffffb8
+
+=============================
+[Load     | pc = 0x80] regs[2] = 10
+[writeback| pc = 0x80] regs[2] = 0xa
+[execute  | pc = 0x84] sll(nop)
+[decode   | pc = 0x88] opcode: 0x0 rs: 3 rt: 2 rd: 2 s_imm: 0x1021, fun =0x21
+[이전까지의 clock:1024]
+[fetch    | pc = 0x8c] instruction = 0xafc20018 sp = 0xffffb8
+
+=============================
+[execute  | pc = 0x88] addu : alu_result : 55(0x37)
+[decode   | pc = 0x8c] opcode: 0x2b rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:1027]
+[fetch    | pc = 0x90] instruction = 0x8fc20018 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x88] regs[2] = 0x37
+[execute  | pc = 0x8c] sw : regs[2]값인 55(0x37)를 저장 예정
+[decode   | pc = 0x90] opcode: 0x23 rs: 30 rt: 2 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:1031]
+[fetch    | pc = 0x94] instruction = 0x3c0e821 sp = 0xffffb8
+
+=============================
+[Store    | pc = 0x8c] Memory[0x3ffff4] = 55(0x37)
+[execute  | pc = 0x90] lw : Memory[0xffffd0]에서 값 불러올 예정
+[decode   | pc = 0x94] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:1035]
+[fetch    | pc = 0x98] instruction = 0x8fbf0024 sp = 0xffffb8
+
+=============================
+[Load     | pc = 0x90] regs[2] = 55
+[writeback| pc = 0x90] regs[2] = 0x37
+[execute  | pc = 0x94] addu : alu_result : 16777144(0xffffb8)
+[decode   | pc = 0x98] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x24, fun =0x24
+[이전까지의 clock:1040]
+[fetch    | pc = 0x9c] instruction = 0x8fbe0020 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0x94] regs[29] = 0xffffb8
+[execute  | pc = 0x98] lw : Memory[0xffffdc]에서 값 불러올 예정
+[decode   | pc = 0x9c] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:1044]
+[fetch    | pc = 0xa0] instruction = 0x27bd0028 sp = 0xffffb8
+
+=============================
+[Load     | pc = 0x98] regs[31] = 28
+[writeback| pc = 0x98] regs[31] = 0x1c
+[execute  | pc = 0x9c] lw : Memory[0xffffd8]에서 값 불러올 예정
+[decode   | pc = 0xa0] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x28, fun =0x28
+[이전까지의 clock:1049]
+[fetch    | pc = 0xa4] instruction = 0x3e00008 sp = 0xffffb8
+
+=============================
+[Load     | pc = 0x9c] regs[30] = 16777184
+[writeback| pc = 0x9c] regs[30] = 0xffffe0
+[execute  | pc = 0xa0] addi/addiu : alu_result:16777184(0xffffe0)
+[decode   | pc = 0xa4] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:1054]
+[fetch    | pc = 0xa8] instruction = 0x0 sp = 0xffffb8
+
+=============================
+[writeback| pc = 0xa0] regs[29] = 0xffffe0
+[execute  | pc = 0xa4] jr :0x1c로 이동
+[decode   | pc = 0xa8] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+[이전까지의 clock:1058]
+[fetch    | pc = 0x1c] instruction = 0x3c0e821 sp = 0xffffe0
+
+=============================
+[execute  | pc = 0xa8] sll(nop)
+[decode   | pc = 0x1c] opcode: 0x0 rs: 30 rt: 0 rd: 29 s_imm: 0xffffe821, fun =0x21
+[이전까지의 clock:1061]
+[fetch    | pc = 0x20] instruction = 0x8fbf001c sp = 0xffffe0
+
+=============================
+[execute  | pc = 0x1c] addu : alu_result : 16777184(0xffffe0)
+[decode   | pc = 0x20] opcode: 0x23 rs: 29 rt: 31 rd: 0 s_imm: 0x1c, fun =0x1c
+[이전까지의 clock:1064]
+[fetch    | pc = 0x24] instruction = 0x8fbe0018 sp = 0xffffe0
+
+=============================
+[writeback| pc = 0x1c] regs[29] = 0xffffe0
+[execute  | pc = 0x20] lw : Memory[0xfffffc]에서 값 불러올 예정
+[decode   | pc = 0x24] opcode: 0x23 rs: 29 rt: 30 rd: 0 s_imm: 0x18, fun =0x18
+[이전까지의 clock:1068]
+[fetch    | pc = 0x28] instruction = 0x27bd0020 sp = 0xffffe0
+
+=============================
+[Load     | pc = 0x20] regs[31] = -1
+[writeback| pc = 0x20] regs[31] = 0xffffffff
+[execute  | pc = 0x24] lw : Memory[0xfffff8]에서 값 불러올 예정
+[decode   | pc = 0x28] opcode: 0x9 rs: 29 rt: 29 rd: 0 s_imm: 0x20, fun =0x20
+[이전까지의 clock:1073]
+[fetch    | pc = 0x2c] instruction = 0x3e00008 sp = 0xffffe0
+
+=============================
+[Load     | pc = 0x24] regs[30] = 0
+[writeback| pc = 0x24] regs[30] = 0x0
+[execute  | pc = 0x28] addi/addiu : alu_result:16777216(0x1000000)
+[decode   | pc = 0x2c] opcode: 0x0 rs: 31 rt: 0 rd: 0 s_imm: 0x8, fun =0x8
+[이전까지의 clock:1078]
+[fetch    | pc = 0x30] instruction = 0x0 sp = 0xffffe0
+
+=============================
+[writeback| pc = 0x28] regs[29] = 0x1000000
+[execute  | pc = 0x2c] jr :0xffffffff로 이동
+[decode   | pc = 0x30] opcode: 0x0 rs: 0 rt: 0 rd: 0 s_imm: 0x0, fun =0x0
+global_timer: 100000
+pc = 0x28 결과 = 55 (10진수), 0x37 (16진수)
